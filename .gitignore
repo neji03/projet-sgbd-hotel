@@ -1,0 +1,6 @@
+*.class
+target/
+.idea/
+*.log
+lib/*.jar
+config.properties
